@@ -1,0 +1,13 @@
+﻿Test Case ID,Ticket ID,Linked Req,Test Level,Test Type,Scenario,Expected Result,Status
+TC-T-101-01,T-101,FR-01,Unit,Positive,Register with valid name email and strong password,Account created with bcrypt hash,Pass
+TC-T-101-02,T-101,FR-01,Unit,Negative,Register with duplicate email address,System blocks registration and shows error,Pass
+TC-T-102-01,T-102,FR-02,Integration,Positive,Login with valid registered credentials,User authenticated and redirected to dashboard,Pass
+TC-T-102-02,T-102,FR-02,Integration,Negative,Login with 5 consecutive wrong passwords,Account temporarily locked per FR-02 V-1.1,Pass
+TC-T-202-01,T-202,FR-08,System,Positive,Complete checkout with valid shipping address and stock,Order ID generated and stock decremented,Pass
+TC-T-202-02,T-202,FR-08,System,Negative,Checkout with empty cart,System prevents checkout and redirects to cart,Pass
+TC-T-203-01,T-203,FR-09,Integration,Positive,Pay via online gateway or select COD,Payment status recorded and order confirmed,Pass
+TC-T-203-02,T-203,FR-13,Integration,Negative,Online payment fails or times out,User prompted to retry or switch to COD without losing cart,Pass
+TC-T-204-01,T-204,FR-10,UAT,Positive,Customer opens order tracking page,Current order status timeline displayed accurately,Pass
+TC-T-206-01,T-206,FR-12,UAT,Positive,Verified buyer submits 5-star rating and review,Review appears on product detail page,Pass
+TC-T-206-02,T-206,FR-12,UAT,Negative,Unverified user attempts to submit review,System restricts review submission to verified buyers,Pass
+TC-T-207-01,T-207,FR-12,System,Positive,Admin generates monthly sales and inventory report,Report exports accurate totals and low-stock items,Pass

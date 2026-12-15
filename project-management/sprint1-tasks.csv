@@ -1,0 +1,7 @@
+﻿User Story ID,Ticket ID,Ticket Title,Priority,Start Date,End Date,Story Points,Resource,Status
+US-01,T-101,Design registration and login UI forms,High,2026-12-04,2026-12-05,2,Kritisha Thapa,Done
+US-01,T-102,Implement authentication & password hashing logic,High,2026-12-05,2026-12-06,3,Barshana Niraula,Done
+US-03,T-103,Build product search bar and category/price filters,High,2026-12-06,2026-12-08,5,Kritisha Thapa,Done
+US-04,T-104,Create product detail page with stock indicator,High,2026-12-07,2026-12-08,3,Kritisha Thapa,Done
+US-05,T-105,Develop seller CRUD product & inventory module,High,2026-12-08,2026-12-10,5,Barshana Niraula,Done
+US-06,T-106,Implement shopping cart state and quantity updates,High,2026-12-09,2026-12-10,5,Barshana Niraula,Done

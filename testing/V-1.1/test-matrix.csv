@@ -1,0 +1,6 @@
+﻿Test Level,Total Cases,Passed,Failed,Pending,Pass Rate
+Unit Testing,2,2,0,0,100%
+Integration Testing,4,4,0,0,100%
+System Testing,5,5,0,0,100%
+User Acceptance Testing (UAT),4,4,0,0,100%
+Total,15,15,0,0,100%
