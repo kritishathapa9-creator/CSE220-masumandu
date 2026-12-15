@@ -1,4 +1,4 @@
-﻿Test Case ID,Ticket ID,Linked Req,Test Level,Test Type,Scenario,Expected Result,Status
+Test Case ID,Ticket ID,Linked Req,Test Level,Test Type,Scenario,Expected Result,Status
 TC-T-101-01,T-101,FR-01,Unit,Positive,Register with valid name email and strong password,Account created and password stored hashed,Pass
 TC-T-101-02,T-101,FR-01,Unit,Negative,Register with duplicate email address,System blocks registration and shows duplicate email error,Pass
 TC-T-102-01,T-102,FR-02,Integration,Positive,Login with valid registered credentials,User authenticated and redirected to dashboard,Pass
