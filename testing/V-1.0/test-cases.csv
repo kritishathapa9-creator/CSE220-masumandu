@@ -1,0 +1,11 @@
+﻿Test Case ID,Ticket ID,Linked Req,Test Level,Test Type,Scenario,Expected Result,Status
+TC-T-101-01,T-101,FR-01,Unit,Positive,Register with valid name email and strong password,Account created and password stored hashed,Pass
+TC-T-101-02,T-101,FR-01,Unit,Negative,Register with duplicate email address,System blocks registration and shows duplicate email error,Pass
+TC-T-102-01,T-102,FR-02,Integration,Positive,Login with valid registered credentials,User authenticated and redirected to dashboard,Pass
+TC-T-102-02,T-102,FR-02,Integration,Negative,Login with incorrect password,Authentication fails and displays invalid credentials message,Pass
+TC-T-103-01,T-103,FR-04,System,Positive,Search existing product keyword with category filter,Matching products returned within 2 seconds,Pass
+TC-T-103-02,T-103,FR-04,System,Negative,Search non-existent product keyword,Empty state message displayed without error,Pass
+TC-T-105-01,T-105,FR-06,System,Positive,Seller adds new product with valid price and stock,Product saved and visible in catalog,Pass
+TC-T-105-02,T-105,FR-06,System,Negative,Seller enters negative stock quantity,Validation error prevents saving negative stock,Pass
+TC-T-106-01,T-106,FR-07,UAT,Positive,Customer adds 2 items to cart and updates quantity,Cart subtotal recalculates accurately,Pass
+TC-T-106-02,T-106,FR-07,UAT,Negative,Customer sets quantity higher than available stock,System caps quantity and warns of stock limit,Pass

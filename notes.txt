@@ -1,1 +1,0 @@
-﻿Hello Git! Starting from scratch.
