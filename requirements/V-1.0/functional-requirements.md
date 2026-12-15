@@ -1,4 +1,4 @@
-﻿# Document Title: Functional Requirements Specification
+# Document Title: Functional Requirements Specification
 # Document ID: DOC-01
 # Version: 1.0
 # Project: Masumandu E-Commerce Platform

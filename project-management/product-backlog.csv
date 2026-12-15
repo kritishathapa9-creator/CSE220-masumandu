@@ -1,4 +1,4 @@
-﻿User Story ID,Epic ID,User Story,Priority,Story Points,Planned Sprint,Status
+User Story ID,Epic ID,User Story,Priority,Story Points,Planned Sprint,Status
 US-01,EP-01,"As a customer, I want to register and log in, so that I can place and track orders.",High,5,SP-1,Done
 US-02,EP-01,"As a customer, I want to manage my profile and delivery addresses, so that checkout is faster.",Medium,2,SP-2,Done
 US-03,EP-02,"As a customer, I want to search and filter products, so that I can find items quickly.",High,5,SP-1,Done

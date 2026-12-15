@@ -1,4 +1,4 @@
-﻿# Document Title: Stakeholder Analysis
+# Document Title: Stakeholder Analysis
 # Document ID: DOC-03
 # Version: 1.0
 # Project: Masumandu E-Commerce Platform
