@@ -5,7 +5,7 @@ Masumandu E-Commerce Platform — CSE 220 Principles of Software Engineering Gro
 
 ## Team Members & Git Details
 - **Kritisha Thapa** — Branch: `kritisha_thapa` | GitHub: `@kritishathapa9-creator` | Role: Project Planning, Requirements & Frontend Design
-- **Barshana Niraula** — Branch: `barshana_niraula` | GitHub: `@<barshana-github-username>` | Role: System Architecture, Testing & Quality Assurance
+- **Barshana Niraula** — Branch: `barshana_niraula` | GitHub: `@niraulabarshana-commits` | Role: System Architecture, Testing & Quality Assurance
 
 ## Repository Structure
 - `requirements/V-1.0` & `V-1.1` — Functional/non-functional requirements and stakeholder artifacts
