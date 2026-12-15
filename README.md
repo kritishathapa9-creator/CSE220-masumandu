@@ -1,4 +1,4 @@
-﻿# CSE220-masumandu
+# CSE220-masumandu
 
 ## Project Overview
 Masumandu E-Commerce Platform — CSE 220 Principles of Software Engineering Group Project.

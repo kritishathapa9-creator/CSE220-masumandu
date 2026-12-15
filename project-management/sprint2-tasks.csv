@@ -1,4 +1,4 @@
-﻿User Story ID,Ticket ID,Ticket Title,Priority,Start Date,End Date,Story Points,Resource,Status
+User Story ID,Ticket ID,Ticket Title,Priority,Start Date,End Date,Story Points,Resource,Status
 US-02,T-201,Build user profile & saved addresses module,Medium,2026-12-11,2026-12-11,2,Kritisha Thapa,Done
 US-07,T-202,Implement checkout summary & order creation workflow,High,2026-12-11,2026-12-13,8,Kritisha Thapa,Done
 US-08,T-203,Integrate online payment & Cash on Delivery options,High,2026-12-12,2026-12-14,8,Barshana Niraula,Done
