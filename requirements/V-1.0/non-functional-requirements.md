@@ -1,4 +1,4 @@
-﻿# Document Title: Non-Functional Requirements Specification
+# Document Title: Non-Functional Requirements Specification
 # Document ID: DOC-02
 # Version: 1.0
 # Project: Masumandu E-Commerce Platform
